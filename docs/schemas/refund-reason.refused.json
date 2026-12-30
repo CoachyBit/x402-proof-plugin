@@ -1,0 +1,35 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "Values that are not a refund reason. Every checker refuses a signed receipt that has one of them (bad_claim), and the seller package refuses to sign them. JSON null means that the claim is missing.",
+  "refused": [
+    "because",
+    "",
+    "EMPTY_RESULT",
+    "Empty_result",
+    " empty_result",
+    "empty_result ",
+    "empty_result\n",
+    "empty_result\u0000",
+    "empty-result",
+    "\u0435mpty_result",
+    "empty_result,stale_data",
+    "unknown",
+    "none",
+    "null",
+    "constructor",
+    "toString",
+    "__proto__",
+    0,
+    1,
+    true,
+    false,
+    [
+      "empty_result"
+    ],
+    [],
+    {
+      "refund_reason": "empty_result"
+    },
+    {}
+  ]
+}

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Runs the checker from this folder, without installing it. Needs Python 3.11+ with cryptography and httpcore.
+here=$(cd "$(dirname "$0")" && pwd) || exit 2
+PYTHONPATH="$here/../python/src${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH
+exec "${PYTHON:-python3}" -m x402_proof_plugin.cli "$@"

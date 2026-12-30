@@ -1,0 +1,12 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "NaN is not JSON.",
+  "expect": "reject",
+  "code": "malformed_input",
+  "now": "2026-01-02T03:04:05+00:00",
+  "body": "{\"results\":[{\"city\":\"Example\",\"celsius\":20}]}",
+  "receipt": "eyJhbGciOiJFZERTQSIsImtpZCI6Ing0MDJxYS12MS1zdHJpY3QtdGVzdC1rZXkiLCJ0eXAiOiJ4NDAyLXJlY2VpcHQrand0In0.eyJpYXQiOjE3NjczMjMwNDUsImlzcyI6Imh0dHBzOi8vc2VsbGVyLmV4YW1wbGUiLCJwcm9vZl9vZl9kYXRhIjp7ImdlbmVyYXRlZF9hdCI6IjIwMjYtMDEtMDJUMDM6MDQ6MDVaIiwieCI6TmFOLCJwYXlsb2FkX3NoYTI1NiI6ImRhMWRhMTA2MTg0YzE1ZGM4N2ExMmNjZGM1MTU2ZDMyN2Q4MTgyOGE4MzA2NDI5NWM4N2Q0NDM4YTM5MGNkYmMifSwicHJvb2Zfb2ZfcGF5bWVudCI6eyJhbW91bnRfYXRvbWljIjoiMTAwMDAiLCJhc3NldCI6IjB4YWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYiIsImNoYWluIjoiZWlwMTU1Ojg0NTMyIiwicGF5bWVudF9pZGVudGlmaWVyIjoiMHgyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyIiwicGF5bWVudF9yZWYiOiIweDExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTEiLCJyYWlsIjoieDQwMl9leGFjdCJ9LCJwcm9vZl9vZl9zYWxlIjp7Im9yZGVyX2lkIjoib3JkX2V4YW1wbGVfMDAwMSIsInJlc291cmNlIjoiL3dlYXRoZXIiLCJzZXR0bGVkX2F0IjoiMjAyNi0wMS0wMlQwMzowNDowNVoifX0.iQALjhW7xzuXocY79hu1vqy_qBUCnPVkwpcL37drxGzR3fUgEhZBjW_rV_K_69uwYJK_p4ezVTfLwMDzq_kNCQ",
+  "decoded_claims": null,
+  "amount_atomic": "10000",
+  "refund_reason": null
+}

@@ -1,0 +1,33 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "iat is written as 1767323045.0, which is the same JSON number.",
+  "expect": "accept",
+  "code": null,
+  "now": "2026-01-02T03:04:05+00:00",
+  "body": "{\"results\":[{\"city\":\"Example\",\"celsius\":20}]}",
+  "receipt": "eyJhbGciOiJFZERTQSIsImtpZCI6Ing0MDJxYS12MS10ZXN0LWtleSIsInR5cCI6Ing0MDItcmVjZWlwdCtqd3QifQ.eyJpYXQiOjE3NjczMjMwNDUuMCwiaXNzIjoiaHR0cHM6Ly9zZWxsZXIuZXhhbXBsZSIsInByb29mX29mX2RhdGEiOnsiZ2VuZXJhdGVkX2F0IjoiMjAyNi0wMS0wMlQwMzowNDowNVoiLCJtYXhfYWdlX3NlY29uZHMiOjMwMCwicGF5bG9hZF9zaGEyNTYiOiJkYTFkYTEwNjE4NGMxNWRjODdhMTJjY2RjNTE1NmQzMjdkODE4MjhhODMwNjQyOTVjODdkNDQzOGEzOTBjZGJjIn0sInByb29mX29mX3BheW1lbnQiOnsiYW1vdW50X2F0b21pYyI6IjEwMDAwIiwiYXNzZXQiOiIweGFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWIiLCJjaGFpbiI6ImVpcDE1NTo4NDUzMiIsInBheW1lbnRfaWRlbnRpZmllciI6IjB4MjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMiIsInBheW1lbnRfcmVmIjoiMHgxMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExIiwicmFpbCI6Ing0MDJfZXhhY3QifSwicHJvb2Zfb2Zfc2FsZSI6eyJvcmRlcl9pZCI6Im9yZF9leGFtcGxlXzAwMDEiLCJyZXNvdXJjZSI6Ii93ZWF0aGVyIiwic2V0dGxlZF9hdCI6IjIwMjYtMDEtMDJUMDM6MDQ6MDVaIn19.2GPdJJcUw2hIS1lybuUgY4dT6Ie_10QWGZGBHl_ELnWMVgNM8PwSBkip8L2T-sdxA16hRWAXpgl5cwhk4tSkAA",
+  "decoded_claims": {
+    "iat": 1767323045.0,
+    "iss": "https://seller.example",
+    "proof_of_data": {
+      "generated_at": "2026-01-02T03:04:05Z",
+      "max_age_seconds": 300,
+      "payload_sha256": "da1da106184c15dc87a12ccdc5156d327d81828a83064295c87d4438a390cdbc"
+    },
+    "proof_of_payment": {
+      "amount_atomic": "10000",
+      "asset": "0xabababababababababababababababababababab",
+      "chain": "eip155:84532",
+      "payment_identifier": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "payment_ref": "0x1111111111111111111111111111111111111111111111111111111111111111",
+      "rail": "x402_exact"
+    },
+    "proof_of_sale": {
+      "order_id": "ord_example_0001",
+      "resource": "/weather",
+      "settled_at": "2026-01-02T03:04:05Z"
+    }
+  },
+  "amount_atomic": "10000",
+  "refund_reason": null
+}

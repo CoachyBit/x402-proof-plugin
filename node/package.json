@@ -1,0 +1,51 @@
+{
+  "name": "@apix402data/x402-proof-plugin",
+  "version": "0.1.0",
+  "description": "Seller-side x402 receipts (X-x402-Proof), quality skips and discovery helpers.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  },
+  "author": "apix402data.com",
+  "keywords": [
+    "x402",
+    "payments",
+    "receipts",
+    "http-402",
+    "seller"
+  ],
+  "homepage": "https://apix402data.com",
+  "bugs": {
+    "url": "https://github.com/CoachyBit/x402-proof-plugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CoachyBit/x402-proof-plugin.git",
+    "directory": "node"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

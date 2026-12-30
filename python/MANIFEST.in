@@ -1,0 +1,2 @@
+# The tests need the vectors in docs, which are only in the repository.
+prune tests

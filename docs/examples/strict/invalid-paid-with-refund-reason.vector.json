@@ -1,0 +1,12 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "Charged, and with a reason why not.",
+  "expect": "reject",
+  "code": "bad_claim",
+  "now": "2026-01-02T03:04:05+00:00",
+  "body": "{\"results\":[{\"city\":\"Example\",\"celsius\":20}]}",
+  "receipt": "eyJhbGciOiJFZERTQSIsImtpZCI6Ing0MDJxYS12MS1zdHJpY3QtdGVzdC1rZXkiLCJ0eXAiOiJ4NDAyLXJlY2VpcHQrand0In0.eyJpYXQiOjE3NjczMjMwNDUsImlzcyI6Imh0dHBzOi8vc2VsbGVyLmV4YW1wbGUiLCJwcm9vZl9vZl9kYXRhIjp7ImdlbmVyYXRlZF9hdCI6IjIwMjYtMDEtMDJUMDM6MDQ6MDVaIiwibWF4X2FnZV9zZWNvbmRzIjozMDAsInBheWxvYWRfc2hhMjU2IjoiZGExZGExMDYxODRjMTVkYzg3YTEyY2NkYzUxNTZkMzI3ZDgxODI4YTgzMDY0Mjk1Yzg3ZDQ0MzhhMzkwY2RiYyJ9LCJwcm9vZl9vZl9wYXltZW50Ijp7ImFtb3VudF9hdG9taWMiOiIxMDAwMCIsImFzc2V0IjoiMHhhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwiY2hhaW4iOiJlaXAxNTU6ODQ1MzIiLCJwYXltZW50X2lkZW50aWZpZXIiOiIweDIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIiLCJwYXltZW50X3JlZiI6IjB4MTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMSIsInJhaWwiOiJ4NDAyX2V4YWN0In0sInByb29mX29mX3NhbGUiOnsib3JkZXJfaWQiOiJvcmRfZXhhbXBsZV8wMDAxIiwicmVmdW5kX3JlYXNvbiI6ImVtcHR5X3Jlc3VsdCIsInJlc291cmNlIjoiL3dlYXRoZXIiLCJzZXR0bGVkX2F0IjoiMjAyNi0wMS0wMlQwMzowNDowNVoifX0.TbEtEcgNeKw8OJgEDRyXq2SkshEDt6rv3y6hEzRH78h3AKhzYBNimRZu2_oSn8tarPH6YB5eX6ONSXi-dpXeCg",
+  "decoded_claims": null,
+  "amount_atomic": "10000",
+  "refund_reason": null
+}

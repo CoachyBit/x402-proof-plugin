@@ -1,0 +1,2190 @@
+[
+ {
+  "name": "html: nginx 404",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><head><title>404 Not Found</title></head><body><center><h1>404 Not Found</h1></center><hr><center>nginx/1.25.3</center></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: page not found, name of the shop behind it",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Page not found | Example Shop</title></head>\n<body><h1>Example Shop</h1><p>Popular products</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p><p>shoes and shirts</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: page not found, name of the shop before it",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Example Shop – Page Not Found</title></head>\n<body><nav>Home</nav><p>Try the search.</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: only the heading says it",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Example</title></head>\n<body><h1>Oops! The page you are looking for could not be found.</h1><a href=/>Home</a></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: we can't find that page",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Example</title></head>\n<body><h1>We can&#39;t find that page</h1></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: heading 404 alone",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Example</title></head>\n<body><h1>404</h1><p>Nothing here.</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: upper case tags and attributes",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE HTML><HTML><HEAD><TITLE dir=\"ltr\">ERROR 404</TITLE></HEAD><BODY CLASS=x>Sorry</BODY></HTML>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: express",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html><html><head><title>Error</title></head><body><pre>Cannot GET /v1/data</pre></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: bad gateway",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>502 Bad Gateway</title></head>\n<body><center><h1>502 Bad Gateway</h1></center></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: browser check",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Just a moment...</title></head>\n<body><div>Checking your browser</div></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: access denied",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Access Denied</title></head>\n<body><h1>Access Denied</h1>You don't have permission to access this.</body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: service unavailable with a script",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Example</title></head>\n<body><script>var a='all is well'</script><h1>Service Unavailable</h1></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: sent as plain text",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Page not found</title></head>\n<body><p>Go home</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: sent as octet-stream",
+  "status": 200,
+  "content_type": "application/octet-stream",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>404</title></head>\n<body><p>Go home</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: sent as JSON",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>404</title></head>\n<body><p>Go home</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "broken_json",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "html: the empty page of an app that runs in the browser",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Example App</title></head>\n<body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div><script src=/a.js></script></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "empty_result",
+  "reason": "empty_page",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "html: a script that never ends",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>x</title></head>\n<body><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script><script></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "empty_result",
+  "reason": "empty_page",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "html: a normal page",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Weather in Berlin</title></head>\n<body><h1>Berlin</h1><p>20 degrees</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "html: an article about a 404",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Example Blog</title></head>\n<body><h1>Why your shop needs a good 404 page</h1><p>Visitors who find that a page was not found leave.</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "html: a long article that begins like an error",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>404 Not Found: the history of an error</title></head>\n<body><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p><p>It was a cold morning in Geneva.</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "html: a picture alone",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title></title></head>\n<body><img src=chart.png></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "html: a head without an end",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!doctype html><title>Berlin</title><meta name=a content=b><p>20 degrees",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "text: go",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "404 page not found\n",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "text: envoy",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "no healthy upstream",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "text: server error",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "Internal Server Error",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "text: too many requests",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "Too Many Requests",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "text: a price that looks like a code",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "404",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "text: a sentence that names an error",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "The word forbidden has nine letters.",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "text: a value",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "42000.5",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "text: a picture is not read",
+  "status": 200,
+  "content_type": "image/png",
+  "body": "404 page not found",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"message\": \"Not Found\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"message\": \"Not Found\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"detail\": \"Not found.\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"detail\": \"Not found.\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"status\": 404}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": 404}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"statusCode\": 404, \"error\": \"Not Found\", \"message\": \"Route GET:/x not found\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"statusCode\": 404, \"error\": \"Not Found\", \"message\": \"Route GET:/x not found\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"code\": \"404\", \"message\": \"x\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"code\": \"404\", \"message\": \"x\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"type\": \"about:blank\", \"title\": \"Gone\", \"status\": 410}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"type\": \"about:blank\", \"title\": \"Gone\", \"status\": 410}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"title\": \"Oops\", \"status\": 503}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"title\": \"Oops\", \"status\": 503}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"message\": \"Internal server error\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"message\": \"Internal server error\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"success\": false, \"message\": \"Rate limit exceeded\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"success\": false, \"message\": \"Rate limit exceeded\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"status\": \"error\", \"message\": \"x\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": \"error\", \"message\": \"x\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"error\": \"x\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"error\": \"x\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"url\": \"https://a.example\", \"status\": 404}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"url\": \"https://a.example\", \"status\": 404}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"code\": 404}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"code\": 404}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"ok\": false}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": false}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"ok\": false, \"reason\": \"wrong checksum\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": false, \"reason\": \"wrong checksum\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"message\": \"Hello\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"message\": \"Hello\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"status\": \"ok\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": \"ok\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"data\": {\"message\": \"Not Found\"}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"data\": {\"message\": \"Not Found\"}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: a message that was sold",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"message\": \"404 means that a page was not found\"}",
+  "result_keys": [
+   "message"
+  ],
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "schema: a good answer",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\", \"celsius\": 20.5, \"day\": 3}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "schema: more fields than it names",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\", \"celsius\": 20.5, \"day\": 3}], \"more\": 1}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "schema: null where it is allowed",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": null, \"celsius\": 1}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "schema: 3.0 is a whole number",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\":[{\"celsius\":1,\"day\":3.0}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "schema: a text for a number",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"celsius\": \"20\"}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "wrong_type: results[].celsius is not number",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: only the second row is wrong",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"celsius\": 1}, {\"celsius\": null}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "wrong_type: results[].celsius is not number",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: true is no number",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"celsius\": true}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "wrong_type: results[].celsius is not number",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: 3.5 is no whole number",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"celsius\": 1, \"day\": 3.5}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "wrong_type: results[].day is not integer",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: an object for a list",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": {\"celsius\": 20}}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "wrong_type: results is not array",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: a field is missing",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\"}]}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "missing_field: results[].celsius",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: a list for an object",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "[1]",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "wrong_type: the answer is not object",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: the answer is not JSON",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "20 degrees",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "schema_mismatch",
+  "reason": "not_json",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "schema: nothing found stays nothing found",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": []}",
+  "result_keys": null,
+  "schema": {
+   "type": "object",
+   "required": [
+    "results"
+   ],
+   "properties": {
+    "results": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "celsius"
+      ],
+      "properties": {
+       "celsius": {
+        "type": "number"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "day": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "age_seconds": 0,
+  "refund_reason": "empty_result",
+  "reason": "no_results",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "age: missing",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\", \"celsius\": 20.5, \"day\": 3}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": null,
+  "refund_reason": "stale_data",
+  "reason": "age_missing",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "age: missing on a page",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Weather</title></head>\n<body><p>20</p></body></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": null,
+  "refund_reason": "stale_data",
+  "reason": "age_missing",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "age: at the limit",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\", \"celsius\": 20.5, \"day\": 3}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 60,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "age: over the limit",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\", \"celsius\": 20.5, \"day\": 3}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 61,
+  "refund_reason": "stale_data",
+  "reason": "too_old",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "age: from the future",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\", \"celsius\": 20.5, \"day\": 3}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": -61,
+  "refund_reason": "stale_data",
+  "reason": "from_the_future",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "age: an empty answer without an age is empty",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": []}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": null,
+  "refund_reason": "empty_result",
+  "reason": "no_results",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "status: 404",
+  "status": 404,
+  "content_type": "application/json",
+  "body": "{\"results\": [1]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "empty_result",
+  "reason": "nothing_found",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "status: 500",
+  "status": 500,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"city\": \"Berlin\", \"celsius\": 20.5, \"day\": 3}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_status",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-16-le with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "//48AGgAdABtAGwAPgA8AGgAZQBhAGQAPgA8AHQAaQB0AGwAZQA+AE4AbwB0ACAARgBvAHUAbgBkADwALwB0AGkAdABsAGUAPgA8AC8AaABlAGEAZAA+ADwAYgBvAGQAeQA+ADwAaAAxAD4ATgBvAHQAIABGAG8AdQBuAGQAPAAvAGgAMQA+ADwALwBiAG8AZAB5AD4APAAvAGgAdABtAGwAPgA=",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a normal page in utf-16-le with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "//48AGgAdABtAGwAPgA8AHQAaQB0AGwAZQA+AFcAZQBhAHQAaABlAHIAPAAvAHQAaQB0AGwAZQA+ADwAYgBvAGQAeQA+ADwAaAAxAD4AQgBlAHIAbABpAG4APAAvAGgAMQA+ADwAcAA+ADIAMAAgAGQAZQBnAHIAZQBlAHMAPAAvAHAAPgA8AC8AYgBvAGQAeQA+ADwALwBoAHQAbQBsAD4A",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a line in utf-16-le with a mark",
+  "status": 200,
+  "content_type": "text/plain",
+  "body_base64": "//40ADAANAAgAHAAYQBnAGUAIABuAG8AdAAgAGYAbwB1AG4AZAA=",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-16-be with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "/v8APABoAHQAbQBsAD4APABoAGUAYQBkAD4APAB0AGkAdABsAGUAPgBOAG8AdAAgAEYAbwB1AG4AZAA8AC8AdABpAHQAbABlAD4APAAvAGgAZQBhAGQAPgA8AGIAbwBkAHkAPgA8AGgAMQA+AE4AbwB0ACAARgBvAHUAbgBkADwALwBoADEAPgA8AC8AYgBvAGQAeQA+ADwALwBoAHQAbQBsAD4=",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a normal page in utf-16-be with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "/v8APABoAHQAbQBsAD4APAB0AGkAdABsAGUAPgBXAGUAYQB0AGgAZQByADwALwB0AGkAdABsAGUAPgA8AGIAbwBkAHkAPgA8AGgAMQA+AEIAZQByAGwAaQBuADwALwBoADEAPgA8AHAAPgAyADAAIABkAGUAZwByAGUAZQBzADwALwBwAD4APAAvAGIAbwBkAHkAPgA8AC8AaAB0AG0AbAA+",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a line in utf-16-be with a mark",
+  "status": 200,
+  "content_type": "text/plain",
+  "body_base64": "/v8ANAAwADQAIABwAGEAZwBlACAAbgBvAHQAIABmAG8AdQBuAGQ=",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-32-le with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "//4AADwAAABoAAAAdAAAAG0AAABsAAAAPgAAADwAAABoAAAAZQAAAGEAAABkAAAAPgAAADwAAAB0AAAAaQAAAHQAAABsAAAAZQAAAD4AAABOAAAAbwAAAHQAAAAgAAAARgAAAG8AAAB1AAAAbgAAAGQAAAA8AAAALwAAAHQAAABpAAAAdAAAAGwAAABlAAAAPgAAADwAAAAvAAAAaAAAAGUAAABhAAAAZAAAAD4AAAA8AAAAYgAAAG8AAABkAAAAeQAAAD4AAAA8AAAAaAAAADEAAAA+AAAATgAAAG8AAAB0AAAAIAAAAEYAAABvAAAAdQAAAG4AAABkAAAAPAAAAC8AAABoAAAAMQAAAD4AAAA8AAAALwAAAGIAAABvAAAAZAAAAHkAAAA+AAAAPAAAAC8AAABoAAAAdAAAAG0AAABsAAAAPgAAAA==",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a normal page in utf-32-le with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "//4AADwAAABoAAAAdAAAAG0AAABsAAAAPgAAADwAAAB0AAAAaQAAAHQAAABsAAAAZQAAAD4AAABXAAAAZQAAAGEAAAB0AAAAaAAAAGUAAAByAAAAPAAAAC8AAAB0AAAAaQAAAHQAAABsAAAAZQAAAD4AAAA8AAAAYgAAAG8AAABkAAAAeQAAAD4AAAA8AAAAaAAAADEAAAA+AAAAQgAAAGUAAAByAAAAbAAAAGkAAABuAAAAPAAAAC8AAABoAAAAMQAAAD4AAAA8AAAAcAAAAD4AAAAyAAAAMAAAACAAAABkAAAAZQAAAGcAAAByAAAAZQAAAGUAAABzAAAAPAAAAC8AAABwAAAAPgAAADwAAAAvAAAAYgAAAG8AAABkAAAAeQAAAD4AAAA8AAAALwAAAGgAAAB0AAAAbQAAAGwAAAA+AAAA",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a line in utf-32-le with a mark",
+  "status": 200,
+  "content_type": "text/plain",
+  "body_base64": "//4AADQAAAAwAAAANAAAACAAAABwAAAAYQAAAGcAAABlAAAAIAAAAG4AAABvAAAAdAAAACAAAABmAAAAbwAAAHUAAABuAAAAZAAAAA==",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-32-be with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "AAD+/wAAADwAAABoAAAAdAAAAG0AAABsAAAAPgAAADwAAABoAAAAZQAAAGEAAABkAAAAPgAAADwAAAB0AAAAaQAAAHQAAABsAAAAZQAAAD4AAABOAAAAbwAAAHQAAAAgAAAARgAAAG8AAAB1AAAAbgAAAGQAAAA8AAAALwAAAHQAAABpAAAAdAAAAGwAAABlAAAAPgAAADwAAAAvAAAAaAAAAGUAAABhAAAAZAAAAD4AAAA8AAAAYgAAAG8AAABkAAAAeQAAAD4AAAA8AAAAaAAAADEAAAA+AAAATgAAAG8AAAB0AAAAIAAAAEYAAABvAAAAdQAAAG4AAABkAAAAPAAAAC8AAABoAAAAMQAAAD4AAAA8AAAALwAAAGIAAABvAAAAZAAAAHkAAAA+AAAAPAAAAC8AAABoAAAAdAAAAG0AAABsAAAAPg==",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a normal page in utf-32-be with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "AAD+/wAAADwAAABoAAAAdAAAAG0AAABsAAAAPgAAADwAAAB0AAAAaQAAAHQAAABsAAAAZQAAAD4AAABXAAAAZQAAAGEAAAB0AAAAaAAAAGUAAAByAAAAPAAAAC8AAAB0AAAAaQAAAHQAAABsAAAAZQAAAD4AAAA8AAAAYgAAAG8AAABkAAAAeQAAAD4AAAA8AAAAaAAAADEAAAA+AAAAQgAAAGUAAAByAAAAbAAAAGkAAABuAAAAPAAAAC8AAABoAAAAMQAAAD4AAAA8AAAAcAAAAD4AAAAyAAAAMAAAACAAAABkAAAAZQAAAGcAAAByAAAAZQAAAGUAAABzAAAAPAAAAC8AAABwAAAAPgAAADwAAAAvAAAAYgAAAG8AAABkAAAAeQAAAD4AAAA8AAAALwAAAGgAAAB0AAAAbQAAAGwAAAA+",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a line in utf-32-be with a mark",
+  "status": 200,
+  "content_type": "text/plain",
+  "body_base64": "AAD+/wAAADQAAAAwAAAANAAAACAAAABwAAAAYQAAAGcAAABlAAAAIAAAAG4AAABvAAAAdAAAACAAAABmAAAAbwAAAHUAAABuAAAAZA==",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-8 with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "77u/PGh0bWw+PGhlYWQ+PHRpdGxlPk5vdCBGb3VuZDwvdGl0bGU+PC9oZWFkPjxib2R5PjxoMT5Ob3QgRm91bmQ8L2gxPjwvYm9keT48L2h0bWw+",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a normal page in utf-8 with a mark",
+  "status": 200,
+  "content_type": "text/html",
+  "body_base64": "77u/PGh0bWw+PHRpdGxlPldlYXRoZXI8L3RpdGxlPjxib2R5PjxoMT5CZXJsaW48L2gxPjxwPjIwIGRlZ3JlZXM8L3A+PC9ib2R5PjwvaHRtbD4=",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a line in utf-8 with a mark",
+  "status": 200,
+  "content_type": "text/plain",
+  "body_base64": "77u/NDA0IHBhZ2Ugbm90IGZvdW5k",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-16-le by its content type",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-16LE",
+  "body_base64": "PABoAHQAbQBsAD4APABoAGUAYQBkAD4APAB0AGkAdABsAGUAPgBOAG8AdAAgAEYAbwB1AG4AZAA8AC8AdABpAHQAbABlAD4APAAvAGgAZQBhAGQAPgA8AGIAbwBkAHkAPgA8AGgAMQA+AE4AbwB0ACAARgBvAHUAbgBkADwALwBoADEAPgA8AC8AYgBvAGQAeQA+ADwALwBoAHQAbQBsAD4A",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-16-be by its content type",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-16BE",
+  "body_base64": "ADwAaAB0AG0AbAA+ADwAaABlAGEAZAA+ADwAdABpAHQAbABlAD4ATgBvAHQAIABGAG8AdQBuAGQAPAAvAHQAaQB0AGwAZQA+ADwALwBoAGUAYQBkAD4APABiAG8AZAB5AD4APABoADEAPgBOAG8AdAAgAEYAbwB1AG4AZAA8AC8AaAAxAD4APAAvAGIAbwBkAHkAPgA8AC8AaAB0AG0AbAA+",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-32-le by its content type",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-32LE",
+  "body_base64": "PAAAAGgAAAB0AAAAbQAAAGwAAAA+AAAAPAAAAGgAAABlAAAAYQAAAGQAAAA+AAAAPAAAAHQAAABpAAAAdAAAAGwAAABlAAAAPgAAAE4AAABvAAAAdAAAACAAAABGAAAAbwAAAHUAAABuAAAAZAAAADwAAAAvAAAAdAAAAGkAAAB0AAAAbAAAAGUAAAA+AAAAPAAAAC8AAABoAAAAZQAAAGEAAABkAAAAPgAAADwAAABiAAAAbwAAAGQAAAB5AAAAPgAAADwAAABoAAAAMQAAAD4AAABOAAAAbwAAAHQAAAAgAAAARgAAAG8AAAB1AAAAbgAAAGQAAAA8AAAALwAAAGgAAAAxAAAAPgAAADwAAAAvAAAAYgAAAG8AAABkAAAAeQAAAD4AAAA8AAAALwAAAGgAAAB0AAAAbQAAAGwAAAA+AAAA",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: utf-16 without a mark or a name",
+  "status": 200,
+  "content_type": "text/plain",
+  "body_base64": "QgBhAGQAIABHAGEAdABlAHcAYQB5AA==",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: an error page in utf-16 without its type",
+  "status": 200,
+  "content_type": "application/octet-stream",
+  "body_base64": "//48AGgAdABtAGwAPgA8AGgAZQBhAGQAPgA8AHQAaQB0AGwAZQA+AE4AbwB0ACAARgBvAHUAbgBkADwALwB0AGkAdABsAGUAPgA8AC8AaABlAGEAZAA+ADwAYgBvAGQAeQA+ADwAaAAxAD4ATgBvAHQAIABGAG8AdQBuAGQAPAAvAGgAMQA+ADwALwBiAG8AZAB5AD4APAAvAGgAdABtAGwAPgA=",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: windows-1252",
+  "status": 200,
+  "content_type": "text/html; charset=windows-1252",
+  "body_base64": "PHRpdGxlPk9vcHM8L3RpdGxlPjxoMT5XZSBjb3VsZG6SdCBmaW5kIHRoYXQgcGFnZTwvaDE+",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a normal page in shift_jis",
+  "status": 200,
+  "content_type": "text/html; charset=shift_jis",
+  "body_base64": "PHRpdGxlPpNWi0M8L3RpdGxlPjxwPpOMi54gMjA8L3A+",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a title with numbers",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>&#78;ot &#70;ound</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a title with hex numbers",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>&#x4E;ot&#x20;&#x46;ound</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a title with no semicolon",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>&#78ot found</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a title with a soft hyphen",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>Not Fo&shy;und</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a title with an unseen space",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>Not​ Fo​und</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a title with full-width letters",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>Ｎｏｔ　Ｆｏｕｎｄ</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a title with a narrow gap",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>Not Found</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a title with an apostrophe",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "body": "<html><title>We can&#x2019;t find that page</title><p>shoes</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: entities that name a price",
+  "status": 200,
+  "content_type": "text/html",
+  "body": "<html><title>&#36;404</title><p>&#53;0 &euro;</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: an escaped tag stays text",
+  "status": 200,
+  "content_type": "text/html",
+  "body": "<html><title>Lesson</title><p>&lt;h1&gt;Not Found&lt;/h1&gt; is what a server says</p></html>",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a text of unseen letters",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "﻿​ ­",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "empty_result",
+  "reason": "empty_body",
+  "quarantine_eligible": false
+ },
+ {
+  "name": "letters: a message with a soft hyphen",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"message\": \"Not Fo­und\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "letters: a message in full-width letters",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"message\": \"Ｎｏｔ found\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "text: a line of CSV that is an error",
+  "status": 200,
+  "content_type": "text/csv",
+  "body": "Not Found\n",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "text: CSV",
+  "status": 200,
+  "content_type": "text/csv",
+  "body": "city,celsius\nBerlin,20\n",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "text: JSON that is an error",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "{\"error\": \"no route\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "text: JSON",
+  "status": 200,
+  "content_type": "text/plain",
+  "body": "{\"city\": \"Berlin\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: \"404 page not found\"",
+  "status": 200,
+  "content_type": "application/json",
+  "body": " \"404 page not found\"",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: \"Internal Server Error\"",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "\"Internal Server Error\"",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: [\"404 page not found\"]",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "[\"404 page not found\"]",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: [{\"error\":\"no route\"}]",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "[{\"error\":\"no route\"}]",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: [{\"ok\":false},{\"ok\":false}]",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "[{\"ok\":false},{\"ok\":false}]",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"status\": 404.0}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": 404.0}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"status\": 4.04e2, \"message\": \"x\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": 4.04e2, \"message\": \"x\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"status\": 503.0}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": 503.0}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "error_page",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"code\": 410.0, \"message\": \"x\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"code\": 410.0, \"message\": \"x\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"success\": false}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"success\": false}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"ok\": false, \"results\": [1]}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": false, \"results\": [1]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"ok\": false, \"city\": \"Berlin\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": false, \"city\": \"Berlin\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"data\": {\"error\": \"x\"}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"data\": {\"error\": \"x\"}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"data\": {\"ok\": false}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"data\": {\"ok\": false}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"result\": {\"status\": 404, \"message\": \"x\"}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"result\": {\"status\": 404, \"message\": \"x\"}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"status\": \"ok\", \"data\": {\"error\": {\"code\": 5}}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": \"ok\", \"data\": {\"error\": {\"code\": 5}}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"response\": {\"error\": \"x\"}, \"meta\": {\"took\": 5}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"response\": {\"error\": \"x\"}, \"meta\": {\"took\": 5}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"a\": {\"b\": {\"c\": {\"error\": \"x\"}}}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"a\": {\"b\": {\"c\": {\"error\": \"x\"}}}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"results\": [\"404 page not found\"]}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [\"404 page not found\"]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"results\": [{\"error\": \"a\"}, {\"message\": \"Not Found\"}]}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"error\": \"a\"}, {\"message\": \"Not Found\"}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"result\": \"Not Found\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"result\": \"Not Found\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "soft_404",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: {\"ok\": true, \"data\": {\"results\": [], \"error\": \"x\"}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": true, \"data\": {\"results\": [], \"error\": \"x\"}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: \"Berlin\"",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "\"Berlin\"",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: \"404\"",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "\"404\"",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: 404.0",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "404.0",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: [\"Not Found\", \"Berlin\"]",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "[\"Not Found\", \"Berlin\"]",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: [{\"ok\": false, \"url\": \"https://a.example\"}]",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "[{\"ok\": false, \"url\": \"https://a.example\"}]",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"results\": [{\"url\": \"https://a.example\", \"error\": \"timeout\"}]}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"url\": \"https://a.example\", \"error\": \"timeout\"}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"results\": [{\"error\": \"x\"}, {\"city\": \"Berlin\"}]}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"results\": [{\"error\": \"x\"}, {\"city\": \"Berlin\"}]}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"domain\": \"a.example\", \"result\": \"not available\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"domain\": \"a.example\", \"result\": \"not available\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"url\": \"https://a.example\", \"body\": \"Not Found\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"url\": \"https://a.example\", \"body\": \"Not Found\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"status\": 404.5, \"message\": \"x\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"status\": 404.5, \"message\": \"x\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"ok\": \"false\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": \"false\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"ok\": true, \"error\": null, \"city\": \"Berlin\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": true, \"error\": null, \"city\": \"Berlin\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"weather\": {\"error\": 0.5, \"celsius\": 20}}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"weather\": {\"error\": 0.5, \"celsius\": 20}}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: {\"translation\": \"access denied\"}",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"translation\": \"access denied\"}",
+  "result_keys": null,
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: \"ok\" is what is sold",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": false, \"url\": \"https://a.example\"}",
+  "result_keys": [
+   "ok"
+  ],
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ },
+ {
+  "name": "json: \"ok\" in a named field, and the call failed",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"ok\": false, \"price\": 5}",
+  "result_keys": [
+   "price"
+  ],
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "says_failed",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: a named field with an error in it",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"quote\": {\"error\": \"x\"}}",
+  "result_keys": [
+   "quote"
+  ],
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": "upstream_error",
+  "reason": "names_an_error",
+  "quarantine_eligible": true
+ },
+ {
+  "name": "json: a named field with the words of an error",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"translation\": \"not found\"}",
+  "result_keys": [
+   "translation"
+  ],
+  "schema": null,
+  "age_seconds": 0,
+  "refund_reason": null,
+  "reason": null,
+  "quarantine_eligible": false
+ }
+]

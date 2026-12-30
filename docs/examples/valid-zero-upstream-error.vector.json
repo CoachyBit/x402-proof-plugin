@@ -1,0 +1,32 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "Nothing was charged.",
+  "expect": "accept",
+  "code": null,
+  "now": "2026-01-02T03:04:05+00:00",
+  "body": "{\"charged\":false,\"ok\":false,\"refund_reason\":\"upstream_error\"}",
+  "receipt": "eyJhbGciOiJFZERTQSIsImtpZCI6Ing0MDJxYS12MS10ZXN0LWtleSIsInR5cCI6Ing0MDItcmVjZWlwdCtqd3QifQ.eyJpYXQiOjE3NjczMjMwNDUsImlzcyI6Imh0dHBzOi8vc2VsbGVyLmV4YW1wbGUiLCJwcm9vZl9vZl9kYXRhIjp7ImdlbmVyYXRlZF9hdCI6IjIwMjYtMDEtMDJUMDM6MDQ6MDVaIiwibWF4X2FnZV9zZWNvbmRzIjozMDAsInBheWxvYWRfc2hhMjU2IjoiMjU2NDgwN2ExNjYwNTZjZWUyNTQyN2VkZDRjM2Q0Njg0ZTJmOTU1YzY2MWViY2MxYTk4ZjdhYzQxMTEzY2E0MCJ9LCJwcm9vZl9vZl9wYXltZW50Ijp7ImFtb3VudF9hdG9taWMiOiIwIiwiYXNzZXQiOiIweGFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWIiLCJjaGFpbiI6ImVpcDE1NTo4NDUzMiIsInBheW1lbnRfaWRlbnRpZmllciI6IjB4MjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMiIsInJhaWwiOiJ4NDAyX2V4YWN0In0sInByb29mX29mX3NhbGUiOnsib3JkZXJfaWQiOiJvcmRfZXhhbXBsZV8wMDAxIiwicmVmdW5kX3JlYXNvbiI6InVwc3RyZWFtX2Vycm9yIiwicmVzb3VyY2UiOiIvd2VhdGhlciJ9fQ.g1N2aM7k10B4vlEaQzFTLH3oxpftc3nkLtOaJ2C_6SfUP_10ppARhKI3aoA0cIPaNLy7VtEtK9PKvdHvsSQVAw",
+  "decoded_claims": {
+    "iat": 1767323045,
+    "iss": "https://seller.example",
+    "proof_of_data": {
+      "generated_at": "2026-01-02T03:04:05Z",
+      "max_age_seconds": 300,
+      "payload_sha256": "2564807a166056cee25427edd4c3d4684e2f955c661ebcc1a98f7ac41113ca40"
+    },
+    "proof_of_payment": {
+      "amount_atomic": "0",
+      "asset": "0xabababababababababababababababababababab",
+      "chain": "eip155:84532",
+      "payment_identifier": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "rail": "x402_exact"
+    },
+    "proof_of_sale": {
+      "order_id": "ord_example_0001",
+      "refund_reason": "upstream_error",
+      "resource": "/weather"
+    }
+  },
+  "amount_atomic": "0",
+  "refund_reason": "upstream_error"
+}

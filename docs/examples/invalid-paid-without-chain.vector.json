@@ -1,0 +1,32 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "Charged, but on no named network.",
+  "expect": "reject",
+  "code": "bad_claim",
+  "now": "2026-01-02T03:04:05+00:00",
+  "body": "{\"results\":[{\"city\":\"Example\",\"celsius\":20}]}",
+  "receipt": "eyJhbGciOiJFZERTQSIsImtpZCI6Ing0MDJxYS12MS10ZXN0LWtleSIsInR5cCI6Ing0MDItcmVjZWlwdCtqd3QifQ.eyJpYXQiOjE3NjczMjMwNDUsImlzcyI6Imh0dHBzOi8vc2VsbGVyLmV4YW1wbGUiLCJwcm9vZl9vZl9kYXRhIjp7ImdlbmVyYXRlZF9hdCI6IjIwMjYtMDEtMDJUMDM6MDQ6MDVaIiwibWF4X2FnZV9zZWNvbmRzIjozMDAsInBheWxvYWRfc2hhMjU2IjoiZGExZGExMDYxODRjMTVkYzg3YTEyY2NkYzUxNTZkMzI3ZDgxODI4YTgzMDY0Mjk1Yzg3ZDQ0MzhhMzkwY2RiYyJ9LCJwcm9vZl9vZl9wYXltZW50Ijp7ImFtb3VudF9hdG9taWMiOiIxMDAwMCIsImFzc2V0IjoiMHhhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwicGF5bWVudF9pZGVudGlmaWVyIjoiMHgyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyIiwicGF5bWVudF9yZWYiOiIweDExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTEiLCJyYWlsIjoieDQwMl9leGFjdCJ9LCJwcm9vZl9vZl9zYWxlIjp7Im9yZGVyX2lkIjoib3JkX2V4YW1wbGVfMDAwMSIsInJlc291cmNlIjoiL3dlYXRoZXIiLCJzZXR0bGVkX2F0IjoiMjAyNi0wMS0wMlQwMzowNDowNVoifX0.eayqMZLGyip5L5RDy25e8hARtQwaB-nru7THi_qYSOHSzbd5Hk8BqisXQk6gn4pajG4t_TlEnXzRaQgT3IRhCQ",
+  "decoded_claims": {
+    "iat": 1767323045,
+    "iss": "https://seller.example",
+    "proof_of_data": {
+      "generated_at": "2026-01-02T03:04:05Z",
+      "max_age_seconds": 300,
+      "payload_sha256": "da1da106184c15dc87a12ccdc5156d327d81828a83064295c87d4438a390cdbc"
+    },
+    "proof_of_payment": {
+      "amount_atomic": "10000",
+      "asset": "0xabababababababababababababababababababab",
+      "payment_identifier": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "payment_ref": "0x1111111111111111111111111111111111111111111111111111111111111111",
+      "rail": "x402_exact"
+    },
+    "proof_of_sale": {
+      "order_id": "ord_example_0001",
+      "resource": "/weather",
+      "settled_at": "2026-01-02T03:04:05Z"
+    }
+  },
+  "amount_atomic": "10000",
+  "refund_reason": null
+}

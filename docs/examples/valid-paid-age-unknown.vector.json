@@ -1,0 +1,31 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "The seller does not know how old the data is, so the receipt does not say it.",
+  "expect": "accept",
+  "code": null,
+  "now": "2026-01-02T03:04:05+00:00",
+  "body": "{\"results\":[{\"city\":\"Example\",\"celsius\":20}]}",
+  "receipt": "eyJhbGciOiJFZERTQSIsImtpZCI6Ing0MDJxYS12MS10ZXN0LWtleSIsInR5cCI6Ing0MDItcmVjZWlwdCtqd3QifQ.eyJpYXQiOjE3NjczMjMwNDUsImlzcyI6Imh0dHBzOi8vc2VsbGVyLmV4YW1wbGUiLCJwcm9vZl9vZl9kYXRhIjp7InBheWxvYWRfc2hhMjU2IjoiZGExZGExMDYxODRjMTVkYzg3YTEyY2NkYzUxNTZkMzI3ZDgxODI4YTgzMDY0Mjk1Yzg3ZDQ0MzhhMzkwY2RiYyJ9LCJwcm9vZl9vZl9wYXltZW50Ijp7ImFtb3VudF9hdG9taWMiOiIxMDAwMCIsImFzc2V0IjoiMHhhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwiY2hhaW4iOiJlaXAxNTU6ODQ1MzIiLCJwYXltZW50X2lkZW50aWZpZXIiOiIweDIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIiLCJwYXltZW50X3JlZiI6IjB4MTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMSIsInJhaWwiOiJ4NDAyX2V4YWN0In0sInByb29mX29mX3NhbGUiOnsib3JkZXJfaWQiOiJvcmRfZXhhbXBsZV8wMDAxIiwicmVzb3VyY2UiOiIvd2VhdGhlciIsInNldHRsZWRfYXQiOiIyMDI2LTAxLTAyVDAzOjA0OjA1WiJ9fQ.R3Gz7wP48WyGZhQVizyLZWw6pnV9XL4_sMkiq-A_lGm6GvcHUUCE6R0RkKRZ9fZCyrbTd_QIFLIzS0bNE_LyBw",
+  "decoded_claims": {
+    "iat": 1767323045,
+    "iss": "https://seller.example",
+    "proof_of_data": {
+      "payload_sha256": "da1da106184c15dc87a12ccdc5156d327d81828a83064295c87d4438a390cdbc"
+    },
+    "proof_of_payment": {
+      "amount_atomic": "10000",
+      "asset": "0xabababababababababababababababababababab",
+      "chain": "eip155:84532",
+      "payment_identifier": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "payment_ref": "0x1111111111111111111111111111111111111111111111111111111111111111",
+      "rail": "x402_exact"
+    },
+    "proof_of_sale": {
+      "order_id": "ord_example_0001",
+      "resource": "/weather",
+      "settled_at": "2026-01-02T03:04:05Z"
+    }
+  },
+  "amount_atomic": "10000",
+  "refund_reason": null
+}

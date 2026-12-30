@@ -1,0 +1,33 @@
+{
+  "status": "Test data for the conformance tests",
+  "note": "Not charged, but a settlement is named.",
+  "expect": "reject",
+  "code": "bad_claim",
+  "now": "2026-01-02T03:04:05+00:00",
+  "body": "{\"results\":[{\"city\":\"Example\",\"celsius\":20}]}",
+  "receipt": "eyJhbGciOiJFZERTQSIsImtpZCI6Ing0MDJxYS12MS10ZXN0LWtleSIsInR5cCI6Ing0MDItcmVjZWlwdCtqd3QifQ.eyJpYXQiOjE3NjczMjMwNDUsImlzcyI6Imh0dHBzOi8vc2VsbGVyLmV4YW1wbGUiLCJwcm9vZl9vZl9kYXRhIjp7ImdlbmVyYXRlZF9hdCI6IjIwMjYtMDEtMDJUMDM6MDQ6MDVaIiwibWF4X2FnZV9zZWNvbmRzIjozMDAsInBheWxvYWRfc2hhMjU2IjoiZGExZGExMDYxODRjMTVkYzg3YTEyY2NkYzUxNTZkMzI3ZDgxODI4YTgzMDY0Mjk1Yzg3ZDQ0MzhhMzkwY2RiYyJ9LCJwcm9vZl9vZl9wYXltZW50Ijp7ImFtb3VudF9hdG9taWMiOiIwIiwiYXNzZXQiOiIweGFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWIiLCJjaGFpbiI6ImVpcDE1NTo4NDUzMiIsInBheW1lbnRfaWRlbnRpZmllciI6IjB4MjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMiIsInBheW1lbnRfcmVmIjoiMHgxMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExIiwicmFpbCI6Ing0MDJfZXhhY3QifSwicHJvb2Zfb2Zfc2FsZSI6eyJvcmRlcl9pZCI6Im9yZF8xIiwicmVmdW5kX3JlYXNvbiI6ImVtcHR5X3Jlc3VsdCIsInJlc291cmNlIjoiL3dlYXRoZXIifX0.nw8dxtWFrkQAO5sMBbUcIt4mWQKcnrddnHGR1vle5vmpaF43H4Jhtccrc4c_oROBYUWaWgTDliNRINcQTmCiDg",
+  "decoded_claims": {
+    "iat": 1767323045,
+    "iss": "https://seller.example",
+    "proof_of_data": {
+      "generated_at": "2026-01-02T03:04:05Z",
+      "max_age_seconds": 300,
+      "payload_sha256": "da1da106184c15dc87a12ccdc5156d327d81828a83064295c87d4438a390cdbc"
+    },
+    "proof_of_payment": {
+      "amount_atomic": "0",
+      "asset": "0xabababababababababababababababababababab",
+      "chain": "eip155:84532",
+      "payment_identifier": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "payment_ref": "0x1111111111111111111111111111111111111111111111111111111111111111",
+      "rail": "x402_exact"
+    },
+    "proof_of_sale": {
+      "order_id": "ord_1",
+      "refund_reason": "empty_result",
+      "resource": "/weather"
+    }
+  },
+  "amount_atomic": "0",
+  "refund_reason": "empty_result"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "The Python and the Node package are tested against this file.",
+  "title": "x402QA v1 refund_reason",
+  "description": "Why a seller charged nothing. Exactly one of these texts: no other case, no spaces around it, no other type.",
+  "type": "string",
+  "enum": [
+    "empty_result",
+    "degraded_upstream",
+    "stale_data",
+    "upstream_error",
+    "schema_mismatch",
+    "unsafe_quote"
+  ]
+}

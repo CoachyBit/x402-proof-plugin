@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x402-proof-plugin"
+version = "0.1.0"
+description = "Seller-side x402 receipts (X-x402-Proof), quality skips and discovery helpers."
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+dependencies = ["cryptography>=46,<52", "httpcore>=1.0.9,<2"]
+authors = [{ name = "apix402data.com" }]
+keywords = ["x402", "payments", "receipts", "http-402", "seller"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.urls]
+Homepage = "https://apix402data.com"
+Source = "https://github.com/CoachyBit/x402-proof-plugin"
+Issues = "https://github.com/CoachyBit/x402-proof-plugin/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "mypy>=1.15,<3", "ruff>=0.12,<0.18"]
+
+[project.scripts]
+x402-proof = "x402_proof_plugin.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+x402_proof_plugin = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+mypy_path = "src:tests"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "ASYNC", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]

@@ -1,0 +1,14 @@
+{
+  "status": "Test data for the conformance tests",
+  "issuer": "https://seller.example",
+  "keys": [
+    {
+      "alg": "EdDSA",
+      "crv": "Ed25519",
+      "kid": "x402qa-v1-test-key",
+      "kty": "OKP",
+      "use": "sig",
+      "x": "7LtZG0e035JGsSTam7bblPSmggWwjKQI27MfKqXlTAQ"
+    }
+  ]
+}
